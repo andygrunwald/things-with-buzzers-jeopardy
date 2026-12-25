@@ -1,5 +1,10 @@
 # things with buzzers: Jeopardy!
 
+> [!NOTE]
+> This project still works, but I currently don't have the time to maintain it.
+> If you want to build upon it, please fork it.
+> Maybe this will change in the future.
+
 A [Jeopardy!](https://en.wikipedia.org/wiki/Jeopardy!) game frontend for _things with buzzers_.
 
 > For more context, we recommend reading [things with buzzers: building them](https://andygrunwald.com/blog/things-with-buzzers-building-them/) and [things with buzzers: playing Jeopardy!](https://andygrunwald.com/blog/things-with-buzzers-playing-jeopardy/).
